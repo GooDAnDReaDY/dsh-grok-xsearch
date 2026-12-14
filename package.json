@@ -1,6 +1,6 @@
 {
   "name": "@goodandready/dsh-grok-xsearch",
-  "version": "0.3.34",
+  "version": "0.3.38",
   "description": "Real-time X (Twitter) search, author profiling, trends, and fact-checking tool suite powered by SuperGrok OAuth for DeepSeek Harness.",
   "license": "MIT",
   "type": "module",
@@ -54,13 +54,16 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
-    "@deepseek-ai/dsh-credentials": "^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.2-alpha.1",
-    "@deepseek-ai/dsh-host-webserver": "^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.2-alpha.1",
-    "@deepseek-ai/dsh-settings": "^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.2-alpha.1",
-    "@deepseek-ai/dsh-tools": "^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.2-alpha.1",
+    "@deepseek-ai/dsh-credentials": "^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.2-alpha.1 || >=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0",
+    "@deepseek-ai/dsh-host-webserver": "^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.2-alpha.1 || >=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0",
+    "@deepseek-ai/dsh-settings": "^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.2-alpha.1 || >=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0",
+    "@deepseek-ai/dsh-tools": "^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.2-alpha.1 || >=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0",
     "@deepseek-ai/schemastery": "^3.18.4"
   },
   "publishConfig": {
     "access": "public"
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
   }
 }
