@@ -1,3 +1,7 @@
+## 0.3.39 (2026-12-19)
+
+- Hygiene (#110): replaced the remaining silent void-catch in lib/client.js with a debug log.
+
 ## 0.3.38 (2026-12-14)
 
 - Fix: подавленные ошибки в `xsearch.js`/`updater.js` больше не глотаются через `void err` — добавлен `lib/best-effort.js` с `noteSuppressed(label, err)` (debug-лог).
