@@ -1,3 +1,9 @@
+## 0.3.40 (2026-12-24)
+
+### Added
+- Vendored internal dsh-plugin-kit 0.2.0 into lib/kit/ (no runtime package dependency).
+- Standard files and scripts/dsh-plugin-check.mjs; npm run check:self.
+
 ## 0.3.39 (2026-12-19)
 
 - Hygiene (#110): replaced the remaining silent void-catch in lib/client.js with a debug log.

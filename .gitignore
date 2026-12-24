@@ -9,3 +9,4 @@ credentials.yaml
 *.log
 *.tgz
 .worktrees/
+openwiki/

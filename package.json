@@ -1,6 +1,6 @@
 {
   "name": "@goodandready/dsh-grok-xsearch",
-  "version": "0.3.39",
+  "version": "0.3.40",
   "description": "Real-time X (Twitter) search, author profiling, trends, and fact-checking tool suite powered by SuperGrok OAuth for DeepSeek Harness.",
   "license": "MIT",
   "type": "module",
@@ -17,7 +17,9 @@
     "README.md",
     "README.ru.md",
     "README.zh.md",
-    "LICENSE"
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md"
   ],
   "keywords": [
     "dsh",
@@ -29,7 +31,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/GooDAnDReaDY/dsh-grok-xsearch.git"
+    "url": "https://github.com/GooDAnDReaDY/dsh-grok-xsearch.git"
   },
   "homepage": "https://github.com/GooDAnDReaDY/dsh-grok-xsearch",
   "bugs": {
@@ -37,7 +39,8 @@
   },
   "scripts": {
     "test": "node --test test/*.test.mjs",
-    "check": "node --check lib/*.js"
+    "check": "node --check lib/*.js",
+    "check:self": "node scripts/dsh-plugin-check.mjs --root ."
   },
   "dsh": {
     "bundle": {
@@ -64,6 +67,7 @@
     "access": "public"
   },
   "engines": {
-    "dsh": ">=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-alpha.1 <0.4.0-0",
+    "node": ">=22"
   }
 }
